@@ -81,7 +81,7 @@ The following key performance indicators were used to summarise the dataset:
 ## 5. Dashboard Preview
 
 The dashboard consolidates the major visualisations from the Python analysis into a single overview.
-[View Dashboard PDF](screenshots/Swiggy_Dashboard.pdf)
+[View Dashboard PDF](screenshots/Swiggy%20Food%20Delivery%20Dashboard.pdf)
 
 **Dashboard highlights:**
 
@@ -132,8 +132,8 @@ Based on the analysis, the following actions could be considered:
 
 The dashboard is provided as a static visual summary of the analysis.
 
-- [Open Dashboard Image](screenshots/Swiggy_Dashboard.png) for a quick overview.
-- [Open Dashboard PDF](screenshots/Swiggy_Dashboard.pdf) for a document-friendly version.
+- [Open Dashboard Image](screenshots/Swiggy%20Food%20Delivery%20Dashboard.jpg) for a quick visual overview.
+- [Open Dashboard PDF](screenshots/Swiggy%20Food%20Delivery%20Dashboard.pdf) for a document-friendly version.
 - Refer to the Jupyter Notebook [Open Jupyter Notebook](notebooks/Swiggy_Food_Delivery_Analysis.ipynb) for the complete Python workflow, data preparation, exploratory data analysis, statistical analysis, and individual visualisations.
 
 The charts are separate visualisations arranged together in a single dashboard layout.
