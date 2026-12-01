@@ -1,156 +1,152 @@
-#Swiggy Food Delivery Data Analysis
+# Swiggy Food Delivery Data Analysis
 
-### Food Delivery & E-Commerce Analytics | Python | Exploratory Data Analysis
+**Student:** Anusrita Das **|** **Organisation:** Sapphire IQ **|** **Project Type:** Exploratory Data Analysis and Business Performance Analysis **|** **Tools Used:** Python, Pandas, NumPy, Matplotlib, Seaborn **|** **Environment:** Jupyter Notebook
 
-## Project Overview
+## 1. Project Overview
 
-This project focuses on analysing Swiggy food delivery order data to understand customer ordering behaviour, food preferences, restaurant performance, delivery efficiency and customer satisfaction.
+This project analyses Swiggy food delivery data to understand customer ordering behaviour, food preferences, restaurant performance, delivery efficiency and customer satisfaction.
 
-The analysis was carried out as part of the **Sapphire IQ Data Analytics Internship Project** using Python. The objective was to explore the dataset, identify meaningful patterns, compare business performance across different categories and cities, and develop practical recommendations based on the findings.
+The objective was to explore ordering patterns, compare business performance across cities and restaurants, identify popular food categories, examine peak ordering periods and investigate relationships between order value, delivery time and customer ratings.
 
-The project uses Python-based data analysis and visualisation techniques to translate raw order data into useful business insights.
+The analysis was performed using Python, with data exploration, cleaning, statistical analysis and visualisation to identify meaningful business insights and practical recommendations.
 
-## Project Objectives
+## 2. Dataset
 
-The analysis addresses four key objectives outlined in the project brief.
+The dataset contains **15,000 records and 15 columns**, covering food delivery orders across multiple cities in India from January to December 2025.
 
-### 1. Overall Order and Customer Patterns
+The dataset includes information relating to:
 
-- Understand the typical amount customers spend on food orders.
-- Identify the most popular food categories and restaurants.
-- Identify the cities receiving the highest number of orders.
-- Examine customer ratings, payment preferences and order status.
+- Order details and order status
+- Food categories
+- Restaurant names
+- Customer locations and cities
+- Order value
+- Payment methods
+- Delivery time
+- Customer ratings
+- Order dates and ordering hours
+- Delivery distance and delivery fees
+- Discounts and other order-related information
 
-### 2. Relationships Between Customer Orders and Delivery Performance
+The analysis focused on:
 
-- Investigate whether higher-value orders take more time to deliver.
-- Compare average order amounts across cities.
-- Examine the relationship between delivery time and customer satisfaction.
-- Identify food categories receiving higher customer ratings.
+- Overall order and customer patterns
+- Food category and restaurant performance
+- City-wise order distribution
+- Payment method preferences
+- Order value and delivery performance
+- Customer ratings and satisfaction
+- Ordering trends by day and hour
+- Relationships between numerical variables
 
-### 3. Business Performance Across Different Groups
+## 3. Data Preparation
 
-- Compare order values across food categories and cities.
-- Identify cities with longer average delivery times.
-- Compare customer ratings across cities and food categories.
-- Examine restaurant and food category performance across different cities.
+The dataset was explored and prepared using Python and Pandas before conducting the analysis.
 
-### 4. Ordering Trends and Business Recommendations
+The workflow included:
 
-- Identify the days with the highest number of orders.
-- Determine the busiest ordering hours.
-- Analyse food category preferences across different time periods.
-- Develop recommendations to improve delivery services, customer satisfaction and business performance.
+- Inspecting the dataset structure, dimensions and column data types.
+- Examining missing values and duplicate records.
+- Reviewing numerical and categorical variables.
+- Preparing date and time information for temporal analysis.
+- Organising categorical variables for comparisons across cities, restaurants, food categories and order status.
+- Preparing the dataset for statistical analysis and visualisation.
 
-## Tools and Technologies
+The complete data preparation and analysis workflow is documented in the Jupyter Notebook.
 
-| Tool / Library | Purpose |
+## 4. KPI Definitions
+
+The following key performance indicators were used to summarise the dataset:
+
+| **KPI** | **Definition** |
 |---|---|
-| Python | Data analysis and processing |
-| Pandas | Data manipulation and analysis |
-| NumPy | Numerical operations |
-| Matplotlib | Data visualisation |
-| Seaborn | Statistical visualisation |
-| Jupyter Notebook | Interactive analysis environment |
+| Total Orders | Count of order records |
+| Average Order Value | Mean of the Order Value column |
+| Average Delivery Time | Mean of the Delivery Time column |
+| Average Customer Rating | Mean of the Rating column |
+| Delivered Orders | Count of orders with Delivered status |
+| Returned Orders | Count of orders with Returned status |
+| Cancelled Orders | Count of orders with Cancelled status |
 
-## Project Workflow
+**Key calculations:**
 
-The analysis followed these stages:
+- Total Orders = `COUNT(Order ID)`
+- Average Order Value = `MEAN(Order Value)`
+- Average Delivery Time = `MEAN(Delivery Time)`
+- Average Customer Rating = `MEAN(Rating)`
+- Delivered Orders = `COUNT(Delivered orders)`
+- Returned Orders = `COUNT(Returned orders)`
+- Cancelled Orders = `COUNT(Cancelled orders)`
 
-1. **Data Loading:** Imported the food delivery dataset into Python using Pandas.
-2. **Data Exploration:** Examined the dataset structure, dimensions, column information and descriptive statistics.
-3. **Data Cleaning:** Checked data quality and handled date and time conversions to support time-based analysis.
-4. **Exploratory Data Analysis:** Analysed order patterns, customer behaviour, restaurant performance and delivery metrics.
-5. **Statistical Analysis:** Examined numerical distributions, descriptive statistics and correlations between selected variables.
-6. **Data Visualisation:** Created charts and heatmaps using Matplotlib and Seaborn.
-7. **Business Interpretation:** Identified key observations and developed practical recommendations.
+## 5. Dashboard Preview
 
-## Analysis and Visualisations
+The dashboard consolidates the major visualisations from the Python analysis into a single overview.
+[View Dashboard PDF](screenshots/Swiggy_Dashboard.pdf)
 
-The notebook explores the following areas:
+**Dashboard highlights:**
 
-### A. Order and Customer Behaviour
-- Order status distribution.
-- Food category-wise order distribution.
-- Order distribution across cities.
-- Payment method preferences.
-- Customer rating distribution.
-- Average order value across food categories.
-- Average customer ratings by food category.
+- Order status distribution
+- Order distribution by food category
+- Order distribution by city
+- Top 10 restaurants by number of orders
+- Order distribution by payment method
+- Distribution of customer ratings
+- Average order value across cities and food categories
+- Top 10 restaurant order distribution across cities
+- Average food category ratings across cities
+- Order value versus delivery time
+- Delivery time versus customer rating
+- Order distribution by day of the week
+- Order distribution by hour
 
-### B. Restaurant Performance
-- Top 10 restaurants by number of orders.
-- Top 10 restaurants by average order value.
-- Restaurant order distribution across cities.
+The dashboard also presents four key performance indicators: total orders, average order value, average delivery time and average customer rating.
 
-### C. Delivery Performance
-- Average delivery time by order status.
-- Delivery time distribution using box plots.
-- Average delivery time by month.
-- Average delivery time across cities.
+## 6. Key Findings
 
-### D. Time-Based Ordering Trends
-- Monthly order trends.
-- Order distribution by day of the week.
-- Order distribution by hour.
-- Food category preferences across different time periods.
+The analysis revealed the following patterns:
 
-### E. Statistical and Relationship Analysis
-- Descriptive statistics for numerical variables.
-- Correlation matrix and correlation heatmap.
-- Relationship between order value and delivery time.
-- Relationship between delivery time and customer ratings.
-- Average food category ratings across cities.
-- Average order value across cities and food categories.
+1. **Overall order volume:** The dataset contains 15,000 orders, of which 14,083 were delivered, 697 were cancelled and 220 were returned.
+2. **Food category preferences:** North Indian food recorded the highest number of orders, with 2,402 orders, followed by Biryani with 1,986 orders.
+3. **Restaurant performance:** Punjabi Tadka recorded the highest number of orders among the restaurants, with 634 orders.
+4. **Payment preferences:** UPI was the most frequently used payment method, accounting for 6,276 orders.
+5. **Ordering patterns:** 8 PM was the peak ordering hour, with 1,886 orders.
+6. **Average order value:** The overall average order value was ₹611.92.
+7. **Delivery performance:** The average delivery time was 43.23 minutes.
+8. **Customer satisfaction:** The average customer rating was 3.99.
+9. **Delivery time and customer ratings:** A negative correlation of approximately -0.389 was observed between delivery time and customer ratings, suggesting that longer delivery times tend to be associated with lower ratings.
+10. **Order value and delivery time:** The correlation was approximately 0.001, indicating virtually no linear relationship between order value and delivery time.
+11. **Delivery distance and time:** Delivery distance and delivery time showed a strong positive correlation of approximately 0.84.
 
-## Key Findings
+## 7. Recommendations
 
-The exploratory analysis revealed several notable patterns:
+Based on the analysis, the following actions could be considered:
 
-- **Order activity:** The dataset contains 15,000 order records, with 14,083 delivered orders, 697 cancelled orders and 220 returned orders.
-- **Popular food categories:** North Indian food recorded the highest order count (2,402), followed by Biryani (1,986).
-- **Payment preferences:** UPI was the most frequently used payment method, accounting for 6,276 orders.
-- **Restaurant performance:** Punjabi Tadka recorded the highest number of orders among the restaurants analysed, with 634 orders.
-- **Peak ordering hour:** 8 PM recorded the highest hourly order volume, with 1,886 orders.
-- **Average order value:** The overall average order value was approximately ₹611.92.
-- **Delivery performance:** The average delivery time was approximately 43.23 minutes.
-- **Customer satisfaction:** The average customer rating was approximately 3.99.
+1. **Prioritise popular food categories:** Maintain availability and restaurant partnerships for high-demand categories such as North Indian food and Biryani.
+2. **Support high-performing restaurants:** Evaluate the operational practices of restaurants with higher order volumes to identify opportunities for improving service consistency.
+3. **Improve peak-hour delivery operations:** Consider allocating delivery resources more effectively during peak ordering hours, particularly around 8 PM.
+4. **Improve delivery efficiency:** Examine delivery routes and distance-related factors to identify opportunities to reduce delivery times.
+5. **Monitor customer satisfaction:** Pay attention to delayed deliveries, as longer delivery times were associated with lower customer ratings.
+6. **Review city-wise performance:** Compare order volumes, average order values and delivery times across cities to identify areas for operational improvement.
 
-### Correlation Insights
+## 8. How to Use the Dashboard
 
-The correlation analysis indicated:
+The dashboard is provided as a static visual summary of the analysis.
 
-- Delivery time and distance had a strong positive correlation (0.84).
-- Delivery fee and distance had a strong positive correlation (0.93).
-- Delivery time and delivery fee showed a positive correlation (0.78).
-- Delivery time and customer rating showed a negative correlation (-0.39).
-- Order value and delivery time showed almost no linear correlation (0.001).
+- [Open Dashboard Image](screenshots/Swiggy_Dashboard.png) for a quick overview.
+- [Open Dashboard PDF](screenshots/Swiggy_Dashboard.pdf) for a document-friendly version.
+- Refer to the Jupyter Notebook [Open Jupyter Notebook](notebooks/Swiggy_Food_Delivery_Analysis.ipynb) for the complete Python workflow, data preparation, exploratory data analysis, statistical analysis, and individual visualisations.
 
-These are observed statistical associations and do not establish causation.
+The charts are separate visualisations arranged together in a single dashboard layout.
 
-## Business Recommendations
+## 9. Limitations
 
-Based on the observed patterns, the following opportunities could be considered:
-
-1. **Delivery optimisation:** Review delivery routes and operational processes for longer-distance orders to improve delivery efficiency.
-2. **Peak-hour planning:** Allocate delivery resources according to the higher order volumes observed during evening hours.
-3. **Customer experience:** Investigate factors associated with lower customer ratings, particularly longer delivery times.
-4. **Restaurant performance:** Study high-performing restaurants and food categories to understand customer preferences and identify opportunities for improved partnerships.
-5. **City-level strategy:** Compare order volumes, average order values and delivery performance across cities to identify areas requiring operational attention.
-6. **Time-based planning:** Use food category preferences across different time periods to support restaurant planning and demand management.
+- The analysis is based on the available dataset and its recorded variables.
+- The findings reflect the recorded orders from January to December 2025 and may not represent future ordering behaviour.
+- Correlation analysis identifies associations between variables but does not establish causation.
+- The analysis is limited to the information available in the dataset and does not include external business or operational data.
 
 ## Conclusion
 
-This project demonstrates how exploratory data analysis can be used to understand food delivery operations and customer behaviour.
+This project provided an opportunity to apply Python-based data cleaning, exploratory data analysis, statistical analysis, correlation analysis and data visualisation to a food delivery dataset.
 
-By examining order patterns, food preferences, restaurant performance, delivery efficiency and customer ratings, the analysis provides a structured view of the factors relevant to food delivery business performance.
-
-The findings and recommendations can support further investigation into operational efficiency, customer experience and business growth.
-
-## Project Information
-
-**Project:** Swiggy Food Delivery Data Analysis  
-**Domain:** Food Delivery & E-Commerce Analytics  
-**Organisation:** Sapphire IQ  
-**Tools:** Python, Pandas, NumPy, Matplotlib and Seaborn  
-**Project Type:** Data Exploration and Exploratory Data Analysis (EDA)
+The findings highlight customer ordering preferences, restaurant performance, city-wise differences, peak ordering periods and relationships between delivery performance and customer satisfaction. These insights provide a foundation for understanding food delivery operations and making data-driven business recommendations.
