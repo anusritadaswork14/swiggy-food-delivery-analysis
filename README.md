@@ -81,7 +81,7 @@ The following key performance indicators were used to summarise the dataset:
 ## 5. Dashboard Preview
 
 The dashboard consolidates the major visualisations from the Python analysis into a single overview.
-[View Dashboard PDF](screenshots/Swiggy%20Food%20Delivery%20Dashboard.pdf)
+[View Dashboard PDF](screenshots/Swiggy%20Food%20Delivery%20Dashboard.jpg)
 
 **Dashboard highlights:**
 
