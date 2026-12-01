@@ -130,13 +130,31 @@ Based on the analysis, the following actions could be considered:
 
 ## 8. How to Use the Dashboard
 
-The dashboard is provided as a static visual summary of the analysis.
+The dashboard presents a consolidated visual summary of the Swiggy Food Delivery Data Analysis.
 
-- [Open Dashboard Image](screenshots/Swiggy%20Food%20Delivery%20Dashboard.jpg) for a quick visual overview.
-- [Open Dashboard PDF](screenshots/Swiggy%20Food%20Delivery%20Dashboard.pdf) for a document-friendly version.
-- Refer to the Jupyter Notebook [Open Jupyter Notebook](notebooks/Swiggy_Food_Delivery_Analysis.ipynb) for the complete Python workflow, data preparation, exploratory data analysis, statistical analysis, and individual visualisations.
+The dashboard can be viewed through the dashboard image or PDF provided in the `screenshots` folder.
 
-The charts are separate visualisations arranged together in a single dashboard layout.
+**KPI cards provide an overview of:**
+
+- Total Orders
+- Average Order Value
+- Average Delivery Time
+- Average Customer Rating
+
+**Visual analysis areas allow users to explore:**
+
+- Order status distribution.
+- Order distribution by food category and city.
+- Top 10 restaurants by number of orders.
+- Order distribution by payment method.
+- Distribution of customer ratings.
+- Average order value across cities and food categories.
+- Restaurant order distribution across cities.
+- Relationships between order value, delivery time, and customer ratings.
+- Ordering trends by day of the week and hour of the day.
+- Food category preferences across different time periods.
+
+Users can refer to the dashboard for an overview of key business metrics and visual findings. The Jupyter Notebook provides the complete Python workflow, data preparation, exploratory analysis, and individual visualisations.
 
 ## 9. Limitations
 
